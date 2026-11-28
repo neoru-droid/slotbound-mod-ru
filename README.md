@@ -7,12 +7,9 @@
 Проверено на актуальной сборке Steam `v1.0.0 (build 9)`.
 
 ## Скачать
-
-- Полное мод-меню «Механизм слота» (`Windows` + `Steam Deck`, ранний доступ: подписка `120 ₽/мес` на все релизы или разовый пост `150 ₽`, откроется всем **29 ноября в 09:00 UTC+10**): [Boosty](https://boosty.to/cd_tixo/posts/d014d4a8-d162-4abb-9a5d-ee4614fb1b8e)
-- Русская таблица Cheat Engine (`Slotbound-CheatTable-RU-v1.0.zip`) и стартовое сохранение (`Slotbound-Save-RU-v1.0.zip`): [GitHub Releases](https://github.com/neoru-droid/slotbound-mod-ru/releases)
-- Новости, патчи и открытия в Telegram: [@neoru_droid](https://t.me/neoru_droid)
-- Новые релизы выходят на 7 дней раньше (подписка `120 ₽/мес` на все релизы или разовый пост `150 ₽`), заказ разбора своей игры (`350 / 750 ₽`): [Boosty](https://boosty.to/cd_tixo)
-- Каталог всех переводов и модов с поиском: [neoru-droid.github.io](https://neoru-droid.github.io/)
+- **[Скачать мод-меню v1.0 (ZIP)](https://github.com/neoru-droid/slotbound-mod-ru/releases/download/v1.0.0/Slotbound-Trainer-RU-v1.0.zip)** · [Таблица .CT и другие файлы на GitHub Releases](https://github.com/neoru-droid/slotbound-mod-ru/releases)
+- **[Страница игры и все архивы на Boosty](https://boosty.to/cd_tixo/posts/d014d4a8-d162-4abb-9a5d-ee4614fb1b8e)**
+- **Ранний доступ и заказ своей игры:** новинки на 7 дней раньше от `120 ₽`, своя игра в очередь - `350 ₽`, разбор вне очереди - `750 ₽` на [Boosty](https://boosty.to/cd_tixo)
 
 ## Скриншоты из игры
 
