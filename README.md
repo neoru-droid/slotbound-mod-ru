@@ -1,5 +1,7 @@
 # Slotbound - Мод-меню «Механизм слота» и таблица Cheat Engine
 
+**[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/slotbound/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/d014d4a8-d162-4abb-9a5d-ee4614fb1b8e)**
+
 ![Slotbound - Мод-меню](docs/screenshots/cover_wide.png)
 
 Панель «Механизм слота» (15 функций в пиксельном стиле игры), русская таблица Cheat Engine (.CT на 12 скриптов) и стартовое сохранение (`10 000` оригинита и все `113` улучшений кузни) для Windows и Steam Deck / Proton. При включении любой функции отправка результатов в таблицу лидеров отключается автоматически.
@@ -9,7 +11,7 @@
 ## Скачать
 - **[Скачать мод-меню v1.0 (ZIP)](https://github.com/neoru-droid/slotbound-mod-ru/releases/download/v1.0.0/Slotbound-Trainer-RU-v1.0.zip)** · [Таблица .CT и другие файлы на GitHub Releases](https://github.com/neoru-droid/slotbound-mod-ru/releases)
 - **[Страница игры и все архивы на Boosty](https://boosty.to/cd_tixo/posts/d014d4a8-d162-4abb-9a5d-ee4614fb1b8e)**
-- **Ранний доступ и заказ своей игры:** новинки на 7 дней раньше от `120 ₽`, своя игра в очередь - `350 ₽`, разбор вне очереди - `750 ₽` на [Boosty](https://boosty.to/cd_tixo)
+- **Ранний доступ и заказ своей игры:** инди-новинки на 14 дней раньше от `120 ₽` (вместо `150 ₽`), тяжёлые флагманы на 30 дней раньше и своя игра в план - `290 ₽` на [Boosty](https://boosty.to/cd_tixo)
 
 ## Скриншоты из игры
 
