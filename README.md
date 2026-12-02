@@ -1,3 +1,37 @@
+<!-- NEORU_EN_START -->
+[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/slotbound/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/d014d4a8-d162-4abb-9a5d-ee4614fb1b8e)
+
+# Slotbound - Mod Menu & Cheat Engine Table (.CT)
+
+Slot Mechanism mod menu (15 options), 12-script Cheat Engine .CT table, and starter save with 10,000 Originite and all 113 forge upgrades.
+
+Interface: RU (EN update planned)
+
+## Features
+
+- Treasury & Slot: +1,000 gold, +50 essence, free spins, guaranteed wins, unit rarity up to Prism, core rerolls, and Joker
+- Legion & Combat: invincible base and army, 1x-10x and one-hit damage, 2x-5x speed, +5/+10 squad cap, and leaderboard auto-block
+- Forge & Meta: +1,000 Originite, all 113 forge upgrades, stage select, Cheat Engine .CT table v1.0, and starter save
+
+## Install
+
+1. Download the latest archive from Releases or Boosty and extract the full folder.
+2. On Windows run the setup `.exe`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+
+VirusTotal: [Slotbound-Trainer-RU-v1.0.zip - 1/62](https://www.virustotal.com/gui/file/aaf2d1a1f83756645556d0ae0a8738d1f3fd4173392cbd49662ed0ce6c5e5fd9) · [Slotbound-CheatMod-RU-v1.0.zip - 0/72](https://www.virustotal.com/gui/file/09501a37332210d143a849be03d3a250c77f38c570e9122ce34e14392f0b4657)
+
+## Links
+
+- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/slotbound/)
+- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/d014d4a8-d162-4abb-9a5d-ee4614fb1b8e)
+- [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
+- [All games catalog](https://neoru-droid.github.io/en/)
+<!-- NEORU_EN_END -->
+
+---
+
+<a id="ru"></a>
+
 # Slotbound - Мод-меню «Механизм слота» и таблица Cheat Engine
 
 **[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/slotbound/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/d014d4a8-d162-4abb-9a5d-ee4614fb1b8e)**
