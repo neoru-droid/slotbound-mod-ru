@@ -1,5 +1,5 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/slotbound/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/d014d4a8-d162-4abb-9a5d-ee4614fb1b8e)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/slotbound/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/d014d4a8-d162-4abb-9a5d-ee4614fb1b8e)
 
 # Slotbound - Mod Menu & Cheat Engine Table (.CT)
 
@@ -23,14 +23,14 @@ VirusTotal: [Slotbound-Trainer-RU-v1.0.zip - 1/62](https://www.virustotal.com/gu
 ## Links
 
 - [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/slotbound/)
-- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/d014d4a8-d162-4abb-9a5d-ee4614fb1b8e)
+- [Boosty (downloads & optional support)](https://boosty.to/cd_tixo/posts/d014d4a8-d162-4abb-9a5d-ee4614fb1b8e)
 - [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
 - [All games catalog](https://neoru-droid.github.io/en/)
 <!-- NEORU_EN_END -->
 
 ---
 
-<a id="ru"></a>
+<a id="user-content-ru"></a>
 
 # Slotbound - Мод-меню «Механизм слота» и таблица Cheat Engine
 
@@ -45,7 +45,7 @@ VirusTotal: [Slotbound-Trainer-RU-v1.0.zip - 1/62](https://www.virustotal.com/gu
 ## Скачать
 - **[Скачать мод-меню v1.0 (ZIP)](https://github.com/neoru-droid/slotbound-mod-ru/releases/download/v1.0.0/Slotbound-Trainer-RU-v1.0.zip)** · [Таблица .CT и другие файлы на GitHub Releases](https://github.com/neoru-droid/slotbound-mod-ru/releases)
 - **[Страница игры и все архивы на Boosty](https://boosty.to/cd_tixo/posts/d014d4a8-d162-4abb-9a5d-ee4614fb1b8e)**
-- **Ранний доступ и заказ своей игры:** инди-новинки на 14 дней раньше от `120 ₽` (вместо `150 ₽`), тяжёлые флагманы на 30 дней раньше и своя игра в план - `290 ₽` на [Boosty](https://boosty.to/cd_tixo)
+- **Обновления и поддержка:** все сборки открыты; следить за фиксами под патчи Steam и поддержать проект можно на [Boosty](https://boosty.to/cd_tixo)
 
 ## Скриншоты из игры
 
@@ -96,5 +96,5 @@ VirusTotal: [Slotbound-Trainer-RU-v1.0.zip - 1/62](https://www.virustotal.com/gu
 
 ## Поддержка проекта
 
-- Все обновления и новинки на Boosty (подписка `120 ₽/мес` на все релизы или разовый пост `150 ₽`): [подписаться](https://boosty.to/cd_tixo)
+- Все сборки открыты; следить за обновлениями и поддержать проект можно на [Boosty](https://boosty.to/cd_tixo)
 - Профиль автора на GitHub: [neoru-droid](https://github.com/neoru-droid)
