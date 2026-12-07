@@ -1,9 +1,13 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/slotbound/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/d014d4a8-d162-4abb-9a5d-ee4614fb1b8e)
+[Русский ↓](#user-content-ru) · [Game Showcase](https://neoru-droid.github.io/games/slotbound/)
 
 # Slotbound - Mod Menu & Cheat Engine Table (.CT)
 
 Slot Mechanism mod menu (15 options), 12-script Cheat Engine .CT table, and starter save with 10,000 Originite and all 113 forge upgrades.
+
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/games/slotbound/)**
+
+Mirror: [GitHub Releases](https://github.com/neoru-droid/slotbound-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/d014d4a8-d162-4abb-9a5d-ee4614fb1b8e)
 
 Interface: RU (EN update planned)
 
@@ -15,16 +19,15 @@ Interface: RU (EN update planned)
 
 ## Install
 
-1. Download the latest archive from Releases or Boosty and extract the full folder.
+1. Download the latest archive from the Showcase page (or the GitHub Releases mirror) and extract the full folder.
 2. On Windows run the setup `.exe`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
 
 VirusTotal: [Slotbound-Trainer-RU-v1.0.zip - 1/62](https://www.virustotal.com/gui/file/aaf2d1a1f83756645556d0ae0a8738d1f3fd4173392cbd49662ed0ce6c5e5fd9) · [Slotbound-CheatMod-RU-v1.0.zip - 0/72](https://www.virustotal.com/gui/file/09501a37332210d143a849be03d3a250c77f38c570e9122ce34e14392f0b4657)
 
 ## Links
 
-- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/slotbound/)
+- [Showcase (demo & screenshots)](https://neoru-droid.github.io/games/slotbound/)
 - [Boosty (downloads & optional support)](https://boosty.to/cd_tixo/posts/d014d4a8-d162-4abb-9a5d-ee4614fb1b8e)
-- [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
 - [All games catalog](https://neoru-droid.github.io/en/)
 <!-- NEORU_EN_END -->
 
@@ -34,18 +37,21 @@ VirusTotal: [Slotbound-Trainer-RU-v1.0.zip - 1/62](https://www.virustotal.com/gu
 
 # Slotbound - Мод-меню «Механизм слота» и таблица Cheat Engine
 
-**[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/slotbound/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/d014d4a8-d162-4abb-9a5d-ee4614fb1b8e)**
-
 ![Slotbound - Мод-меню](docs/screenshots/cover_wide.png)
 
 Панель «Механизм слота» (15 функций в пиксельном стиле игры), русская таблица Cheat Engine (.CT на 12 скриптов) и стартовое сохранение (`10 000` оригинита и все `113` улучшений кузни) для Windows и Steam Deck / Proton. При включении любой функции отправка результатов в таблицу лидеров отключается автоматически.
 
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/slotbound/)**
+
+Зеркало: [GitHub Releases](https://github.com/neoru-droid/slotbound-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/d014d4a8-d162-4abb-9a5d-ee4614fb1b8e) · [Telegram @neoru_droid](https://t.me/neoru_droid)
+
 Проверено на актуальной сборке Steam `v1.0.0 (build 9)`.
 
 ## Скачать
-- **[Скачать мод-меню v1.0 (ZIP)](https://github.com/neoru-droid/slotbound-mod-ru/releases/download/v1.0.0/Slotbound-Trainer-RU-v1.0.zip)** · [Таблица .CT и другие файлы на GitHub Releases](https://github.com/neoru-droid/slotbound-mod-ru/releases)
-- **[Страница игры и все архивы на Boosty](https://boosty.to/cd_tixo/posts/d014d4a8-d162-4abb-9a5d-ee4614fb1b8e)**
-- **Обновления и поддержка:** все сборки открыты; следить за фиксами под патчи Steam и поддержать проект можно на [Boosty](https://boosty.to/cd_tixo)
+
+- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.github.io/games/slotbound/)**
+- Зеркало архивов: [GitHub Releases](https://github.com/neoru-droid/slotbound-mod-ru/releases/latest)
+- Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/d014d4a8-d162-4abb-9a5d-ee4614fb1b8e) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ## Скриншоты из игры
 
