@@ -1,11 +1,11 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru) · [Game Showcase](https://neoru-droid.github.io/games/slotbound/)
+[Русский ↓](#user-content-ru) · [Game Showcase](https://neoru-droid.com/games/slotbound/)
 
 # Slotbound - Mod Menu & Cheat Engine Table (.CT)
 
 Slot Mechanism mod menu (15 options), 12-script Cheat Engine .CT table, and starter save with 10,000 Originite and all 113 forge upgrades.
 
-**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/games/slotbound/)**
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.com/games/slotbound/)**
 
 Mirror: [GitHub Releases](https://github.com/neoru-droid/slotbound-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/d014d4a8-d162-4abb-9a5d-ee4614fb1b8e)
 
@@ -26,9 +26,9 @@ VirusTotal: [Slotbound-Trainer-RU-v1.0.zip - 1/62](https://www.virustotal.com/gu
 
 ## Links
 
-- [Showcase (demo & screenshots)](https://neoru-droid.github.io/games/slotbound/)
+- [Showcase (demo & screenshots)](https://neoru-droid.com/games/slotbound/)
 - [Boosty (downloads & optional support)](https://boosty.to/cd_tixo/posts/d014d4a8-d162-4abb-9a5d-ee4614fb1b8e)
-- [All games catalog](https://neoru-droid.github.io/en/)
+- [All games catalog](https://neoru-droid.com/en/)
 <!-- NEORU_EN_END -->
 
 ---
@@ -41,7 +41,7 @@ VirusTotal: [Slotbound-Trainer-RU-v1.0.zip - 1/62](https://www.virustotal.com/gu
 
 Панель «Механизм слота» (15 функций в пиксельном стиле игры), русская таблица Cheat Engine (.CT на 12 скриптов) и стартовое сохранение (`10 000` оригинита и все `113` улучшений кузни) для Windows и Steam Deck / Proton. При включении любой функции отправка результатов в таблицу лидеров отключается автоматически.
 
-**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/slotbound/)**
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.com/games/slotbound/)**
 
 Зеркало: [GitHub Releases](https://github.com/neoru-droid/slotbound-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/d014d4a8-d162-4abb-9a5d-ee4614fb1b8e) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
@@ -49,7 +49,7 @@ VirusTotal: [Slotbound-Trainer-RU-v1.0.zip - 1/62](https://www.virustotal.com/gu
 
 ## Скачать
 
-- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.github.io/games/slotbound/)**
+- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.com/games/slotbound/)**
 - Зеркало архивов: [GitHub Releases](https://github.com/neoru-droid/slotbound-mod-ru/releases/latest)
 - Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/d014d4a8-d162-4abb-9a5d-ee4614fb1b8e) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
